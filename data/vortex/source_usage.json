@@ -393,6 +393,13 @@
     "swimmers-ear"
    ]
   },
+  "src.cdc-niosh-heat-related-illnesses": {
+   "slug": "cdc-niosh-heat-related-illnesses",
+   "units": [
+    "exertional-heat-exhaustion",
+    "exertional-heat-stroke"
+   ]
+  },
   "src.chatard-wilson-2003-drafting-distance": {
    "slug": "chatard-wilson-2003-drafting-distance",
    "units": [
@@ -2142,6 +2149,13 @@
     "periodization.triathlon.race_pace"
    ]
   },
+  "src.nhs-heat-exhaustion-heatstroke": {
+   "slug": "nhs-heat-exhaustion-heatstroke",
+   "units": [
+    "exertional-heat-exhaustion",
+    "exertional-heat-stroke"
+   ]
+  },
   "src.nicholls-1984-achievement-motivation": {
    "slug": "nicholls-1984-achievement-motivation",
    "units": [
@@ -2825,6 +2839,19 @@
     "periodization.structure.youth_high_intensity"
    ]
   },
+  "src.pmid-21824876": {
+   "slug": "pmid-21824876",
+   "units": [
+    "exertional-heat-exhaustion",
+    "exertional-heat-stroke"
+   ]
+  },
+  "src.pmid-23891244": {
+   "slug": "pmid-23891244",
+   "units": [
+    "exertional-heat-stroke"
+   ]
+  },
   "src.pmid-24421735": {
    "slug": "pmid-24421735",
    "units": [
@@ -2835,6 +2862,12 @@
    "slug": "pmid-24799686",
    "units": [
     "breathing.regulation.wim_hof"
+   ]
+  },
+  "src.pmid-24983342": {
+   "slug": "pmid-24983342",
+   "units": [
+    "exertional-heat-stroke"
    ]
   },
   "src.pmid-24984154": {
@@ -2863,6 +2896,13 @@
     "breathing.regulation.wim_hof"
    ]
   },
+  "src.pmid-26381473": {
+   "slug": "pmid-26381473",
+   "units": [
+    "exertional-heat-exhaustion",
+    "exertional-heat-stroke"
+   ]
+  },
   "src.pmid-26855425": {
    "slug": "pmid-26855425",
    "units": [
@@ -2882,6 +2922,12 @@
     "starts-turns.tech.15"
    ]
   },
+  "src.pmid-29269003": {
+   "slug": "pmid-29269003",
+   "units": [
+    "free.tech.9"
+   ]
+  },
   "src.pmid-30485006": {
    "slug": "pmid-30485006",
    "units": [
@@ -2892,6 +2938,12 @@
    "slug": "pmid-30521295",
    "units": [
     "surfers-ear-exostosis"
+   ]
+  },
+  "src.pmid-31981710": {
+   "slug": "pmid-31981710",
+   "units": [
+    "exertional-heat-stroke"
    ]
   },
   "src.pmid-32310515": {
@@ -2948,6 +3000,7 @@
   "src.pmid-40783351": {
    "slug": "pmid-40783351",
    "units": [
+    "exertional-heat-stroke",
     "hypothermia-swimmers"
    ]
   },
@@ -4578,6 +4631,12 @@
     "starts-turns.tech.56"
    ]
   },
+  "src.world-aquatics-2026-competition-regulations": {
+   "slug": "world-aquatics-2026-competition-regulations",
+   "units": [
+    "starts-turns.tech.29"
+   ]
+  },
   "src.wu-2026-buteyko-meta": {
    "slug": "wu-2026-buteyko-meta",
    "units": [
@@ -5092,6 +5151,22 @@
   "swimmers-ear": [
    "src.cdc-mmwr-2003-2007",
    "src.pmid-32310515"
+  ],
+  "exertional-heat-exhaustion": [
+   "src.cdc-niosh-heat-related-illnesses",
+   "src.nhs-heat-exhaustion-heatstroke",
+   "src.pmid-21824876",
+   "src.pmid-26381473"
+  ],
+  "exertional-heat-stroke": [
+   "src.cdc-niosh-heat-related-illnesses",
+   "src.nhs-heat-exhaustion-heatstroke",
+   "src.pmid-21824876",
+   "src.pmid-23891244",
+   "src.pmid-24983342",
+   "src.pmid-26381473",
+   "src.pmid-31981710",
+   "src.pmid-40783351"
   ],
   "breathing.training.imt": [
    "src.chen-2026-rmt-swimmers-meta",
@@ -5684,7 +5759,8 @@
    "src.hall-murphy-2020"
   ],
   "free.tech.9": [
-   "src.hall-sr-2020"
+   "src.hall-sr-2020",
+   "src.pmid-29269003"
   ],
   "psych.arousal.izof": [
    "src.hanin-1997-izof",
@@ -7507,7 +7583,8 @@
   ],
   "starts-turns.tech.29": [
    "src.usa-swimming-101-6-individual-medley",
-   "src.world-aquatics-2023-swimming-technical-rules"
+   "src.world-aquatics-2023-swimming-technical-rules",
+   "src.world-aquatics-2026-competition-regulations"
   ],
   "BrSt1": [
    "src.usa-swimming-foundations"

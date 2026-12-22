@@ -230,17 +230,22 @@ points:
   stroke: free
   category: stroke-cycle
   title: 高肘捕水（EVF）——降低上臂阻力、最大化推進面積的核心技術
-  summary: Early Vertical Forearm（EVF）讓上臂與游進方向平行（阻力最小），手掌和前臂同時面向後方（推進面積最大化）；常見誤解是「高肘讓前臂推進」，實際目的是降低上臂阻力。
+  summary: Early Vertical Forearm（EVF）讓上臂與游進方向平行（阻力最小），手掌和前臂一起早點朝後（推進面積較大）。手掌出力最多，前臂較少但不是零，佔幾成還沒有可靠數字。
   mechanism:
     certainty: 🔵
-    text: 上臂是全身最大截面積部位之一；任何讓上臂橫向伸出的動作都製造正面阻力。高肘讓上臂平行游進方向，使手掌成為主推進面而非前臂（前臂是圓形截面，推進效率低於扁平手掌）。
+    text: 上臂是全身最大截面積部位之一；任何讓上臂橫向伸出的動作都製造正面阻力。高肘讓上臂平行游進方向，並讓手掌和前臂一起朝後。手掌是主推進面，因為它最平、在水裡走得最快；前臂出力較少，但不是沒有。
   evidence:
   - certainty: 🟠
-    text: 划臂的推進主要來自手掌而非前臂。
+    text: 划臂的推進主要來自手掌，前臂較少。
     source: Hall, G., Sr. The Correct Pulling Motion for Sprint Freestyle. The Race Club.
     source_ids:
     - src.hall-sr-2020
     caveat: 這是教練論述，該文沒有附任何測量；本庫原先寫的「PDM 測試確認」與「三個物理原因（形狀、速度、拳頭測試）均支持」都不在該文內——三個原因散見 The Race Club 其他 Aqua Notes，該機構另處給的「約 90% 來自手掌」是自家估計值，本庫不採用。
+  - certainty: 🟢
+    text: 電腦模擬手與前臂從靜止起動的平移，手的力係數約為前臂的兩倍；前臂也有受力，不是零。係數不等於力，不能換算成手佔三分之二。
+    source: Samson, M., Monnet, T., Bernard, A., Lacouture, P., & David, L. (2018). Analysis of a swimmer's hand and forearm in impulsive start from rest using computational fluid dynamics in unsteady flow conditions. Journal of Biomechanics, 67, 157-165.
+    source_ids:
+    - src.pmid-29269003
   practical_implication: 教學口令應從「讓前臂推水」改為「保持肘尖朝向游進方向」；高肘的訓練限制因素是前鋸肌耐力，而非技術理解。
   cross_ref: free.tech.10（前鋸肌硬體邊界）
   cross_ref_ids:
@@ -1462,13 +1467,13 @@ points:
   stroke: breast
   category: timing
   title: 手腳時序：效率最敏感的變數
-  summary: arm-leg coordination 時序與游速的相關性在各項技術指標中最高；Adam Peaty 的 late kick 技術代表了精英演進方向。
+  summary: arm-leg coordination 時序與游速的相關性在各項技術指標中最高；一般節奏是手拉完、開始往前送時收腿，手到位後才蹬；有菁英選手用更晚的踢腿時機，但該多晚沒有定論。
   mechanism:
     certainty: 🟢
     source_ids:
     - src.nicol-2022-breaststroke-systematic-review
     - src.ward-2018
-    text: 傳統時序為外划時收腿、insweep 時踢腿；Peaty 的 late kick 在 insweep 啟動時才踢腿（比傳統更晚），週期內的速度谷值較淺、速度回復較完整。兩個推進峰值（手的 insweep 與腿踢）之間該隔多遠，目前文獻沒有一致答案——見下方證據列的爭議說明，不要把「盡量接近但不重疊」當成已定論的原則。
+    text: 手還在往內拉時腿先不動；手拉完、轉往前送時腿跟著收，手快伸直時腳掌已轉好，手到位後才蹬。實驗中把踢腿時機再往後延，週期內的速度谷值較淺、速度回復較完整，但沒有量游速或成績。兩個推進峰值（手的 insweep 與腿踢）之間該隔多遠，目前文獻沒有一致答案——見下方證據列的爭議說明，不要把「盡量接近但不重疊」當成已定論的原則。
   evidence:
   - certainty: 🟢
     text: arm-leg coordination 時序與游速的相關性在所有技術指標中最高
@@ -2061,7 +2066,7 @@ points:
   stroke: fly
   category: stroke-cycle
   title: 一個完整划手週期的閉環連動地圖
-  summary: 蝶式一個划手週期由低頭入水→第一踢→外划捕水→內划上划→出水→第二踢→空中恢復→入水構成閉環，每節點同時完成自身任務並為下一步準備條件。
+  summary: 蝶式一個划手週期由低頭入水→第一踢→外划捕水→內划→上划與第二踢同時→出水→空中恢復→入水構成閉環，每節點同時完成自身任務並為下一步準備條件。
   mechanism:
     certainty: 🔵
     text: 任何節點的品質同時決定「接收多少上一步能量」與「給下一步輸送多少能量」——節點失品質的代價是雙向的。
@@ -3830,17 +3835,17 @@ points:
 - id: starts-turns.tech.29
   stroke: starts-turns
   category: stroke-cycle
-  title: 背→蛙規則：觸牆時仰臥、離牆時俯臥，旋轉在牆上完成
-  summary: 背→蛙規則精確解讀：觸牆時仍在仰臥位置（腹面朝上），離牆時肩部已完成 ≥ 90° 旋轉至俯臥；旋轉在牆上完成，觸牆與離牆是兩個獨立時間點要求。
+  title: 背→蛙規則：觸牆時仰臥，離牆後第一次划手開始前轉回俯臥
+  summary: 背→蛙規則精確解讀：觸牆時仍在仰臥位置（腹面朝上），觸牆後怎麼轉都可以；世界泳聯 2026 年 11 月版要求離牆後第一次划手開始時已俯臥。美國泳協的條文較嚴，離牆時肩就要到或過垂直面。比賽前先看該賽會用哪一版。
   mechanism:
     certainty: 🟢
     source_ids:
+    - src.world-aquatics-2026-competition-regulations
     - src.usa-swimming-101-6-individual-medley
-    - src.world-aquatics-2023-swimming-technical-rules
-    text: 規則把兩個時間點分開規範：觸牆時必須仍在仰臥、離牆時肩部須已過垂直面轉向俯臥；中間的旋轉在牆上完成。常見犯規是觸牆前提前側滾（疲勞時加快觸牆的捷徑）。
+    text: 規則把兩個時間點分開規範：觸牆時必須仍在仰臥；離牆後第一次划手開始時必須已俯臥（世界泳聯現行版）。離牆時就轉好、轉好才踢腿，是同時符合較嚴版本的保險做法。常見犯規是觸牆前提前側滾（疲勞時加快觸牆的捷徑）。
   evidence:
   - certainty: 🟢
-    text: 明文出自 USA Swimming 規則 101.6.3.B(2)：「觸牆時必須在仰臥；完成合法觸牆後可用任何方式轉身，但離牆時肩部須位於或超過垂直面轉向俯臥，且第一次划手前須成蛙式姿勢。」 World Aquatics 的規則書沒有等價明文，它是 SW 9.4（各段依該式的完成規則）接 SW 6.5 （仰式須以仰臥觸牆）推出來的，只規範觸牆、不規範離牆。
+    text: 明文出自 USA Swimming 規則 101.6.3.B(2)：「觸牆時必須在仰臥；完成合法觸牆後可用任何方式轉身，但離牆時肩部須位於或超過垂直面轉向俯臥，且第一次划手前須成蛙式姿勢。」 World Aquatics 2023 年版規則書沒有等價明文，它是 SW 9.4（各段依該式的完成規則）接 SW 6.5 （仰式須以仰臥觸牆）推出來的，只規範觸牆、不規範離牆；2026 年 11 月版已明文要求離牆後第一次划手開始時俯臥。
     source: USA Swimming. Rule 101.6.3.B(2) Individual Medley；World Aquatics (2023). Swimming Technical Rules 2023–2025, SW 9.4 與 SW 6.5.
     source_ids:
     - src.usa-swimming-101-6-individual-medley
@@ -3849,14 +3854,14 @@ points:
 - id: starts-turns.tech.30
   stroke: starts-turns
   category: comparison
-  title: 背→蛙三種轉法比較：Crossover 推出速度最高，但 7.5m 成績無顯著差異
-  summary: Crossover 轉法推出速度（2.17 m/s）顯著高於 Open（2.03）與 Somersault（2.02），但 7.5m 成績三種技術無顯著差異；執行穩定性可能比技術選擇更重要。
+  title: 背→蛙四種轉法比較：Crossover 推出速度最高，但 7.5m 成績無顯著差異
+  summary: Crossover 轉法推出速度（2.17 m/s）高於 Open（2.03）、後空翻 Somersault（2.02）與桶式 Bucket（2.01），但離牆到 7.5m 的時間四種沒有顯著差異；受試者約 12 歲，不能推到熟練的菁英選手。
   mechanism:
     certainty: 🔵
-    text: 三種技術在推出速度與水下路徑效率之間做不同取捨：Crossover 腳觸牆最淺（推蹬最水平），Somersault 最深（推蹬方向偏上但水下路徑更深）；速度差距在 7.5m 內被阻力抹平，且 pullout 品質主導後段。
+    text: 幾種技術在推出速度與水下路徑效率之間做不同取捨：Crossover 腳觸牆最淺（推蹬最水平），Somersault 最深（推蹬方向偏上但水下路徑更深）；速度差距在 7.5m 內被阻力抹平，且 pullout 品質主導後段。
   evidence:
   - certainty: 🟢
-    text: Crossover 推出 2.17 ± 0.05 m/s（p = 0.01 顯著）；7.5m 成績三種技術無顯著差異（平均 4.86 ± 0.98 s）；受試者為 age-group swimmers。
+    text: Crossover 推出 2.17 ± 0.05 m/s（p = 0.01 顯著）；離牆到 7.5m 平均 7.12 ± 0.90 s，四種技術無顯著差異（p = 0.75）；受試者為 18 名約 12 歲泳者，練習四週後測。
     source: PMC7918682
     source_ids:
     - src.pmc7918682
@@ -3865,12 +3870,12 @@ points:
 - id: starts-turns.tech.31
   stroke: starts-turns
   category: comparison
-  title: 背→蛙三種轉法適用情境
-  summary: Open turn 適合初學者與長距離 IM；Bucket turn 需良好憋氣能力；Crossover 適合短距離 IM 技術熟練者，技術要求最高且失誤易犯規。
+  title: 背→蛙四種轉法適用情境
+  summary: Open turn 適合初學者與長距離 IM；後空翻（Somersault）頭往後沉、要早吸最後一口氣，需良好憋氣能力；桶式（Bucket）背貼水面、腳從側邊繞上牆，能晚一點吸氣；Crossover 適合短距離 IM 技術熟練者，技術要求最高且失誤易犯規。
   mechanism:
     certainty: 🟠
-    observation_basis: 三種轉法的適用情境分類來自 360swim、U.S. Masters Swimming 與 Swimming World 的公開教學內容，不是本專案的教練觀測；族群是成人泳者與 masters 競賽者。外推邊界：「Bucket turn 的 pullout 氧耗高」是教學說法，本專案沒有查到對背→蛙三種轉法做代謝或攝氧量對照的研究，該項只能當作選轉法時的權衡提示，不可寫成已量化的生理代價。
-    text: Open turn 旋轉弧度最長但動作穩定；Bucket turn 翻滾後 pullout 氧耗高；Crossover 旋轉複雜，提前過垂直面是犯規高風險點。
+    observation_basis: 轉法的適用情境分類來自 360swim、U.S. Masters Swimming 與 Swimming World 的公開教學內容，不是本專案的教練觀測；族群是成人泳者與 masters 競賽者。外推邊界：有人把後空翻也叫 bucket，看動作別只聽名字。「後空翻的 pullout 氧耗高」是教學說法，本專案沒有查到對背→蛙轉法做代謝或攝氧量對照的研究，該項只能當作選轉法時的權衡提示，不可寫成已量化的生理代價。
+    text: Open turn 旋轉弧度最長但動作穩定；後空翻閉氣時間較長；桶式能較晚吸氣；Crossover 旋轉複雜，提前過垂直面是犯規高風險點。
   practical_implication: 400 IM 疲勞段若無法完整執行 Crossover，改用 Open turn 更穩定；100/200 IM 技術熟練者可考慮 Crossover。
 - id: starts-turns.tech.32
   stroke: starts-turns
@@ -4005,7 +4010,7 @@ points:
   stroke: starts-turns
   category: comparison
   title: 水下速度是起跳時間的最強預測因子——勝過離台時間與飛行距離
-  summary: 跨所有競技層級包含 Paralympic，水下階段速度是「總起跳時間（到 15m）」的最強預測因子；離台時間與飛行距離的影響相對次要。S10 / Olympic 級選手水下速度約 3 m/s，S8/S9 級因 streamline 維持困難常低 40–50%。
+  summary: 跨所有競技層級包含 Paralympic，水下階段速度是「總起跳時間（到 15m）」的最強預測因子；離台時間與飛行距離的影響相對次要。最輕度肢體障礙組（S10）的水下速度和奧運選手相近，障礙較重的 S9、S8 較慢。
   mechanism:
     certainty: 🔵
     text: 起跳後身體速度從入水的 5–6 m/s 開始衰減，水下階段越短/越快、抵達 15m 越快。streamline 緊度與第一下海豚踢時機直接決定衰減曲線；任何 streamline 鬆掉的瞬間阻力暴增（速度平方）。對 S8/S9 等軀幹控制不全的選手，streamline 維持困難造成顯著速度損失，因此這類選手的起跳改善重點不是離台爆發力（無法輕易改善），而是水下姿勢（可大幅改善）。

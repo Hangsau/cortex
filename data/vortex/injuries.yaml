@@ -1577,7 +1577,7 @@ injuries:
     trigger_phase: 室內泳池(三氯胺封閉累積)、水質管理不佳、無泳鏡游泳
     who: 所有不戴泳鏡游泳者；長時間/高頻訓練競技泳者；室內泳池工作人員
   epidemiology:
-    prevalence: 游泳者紅眼/刺激主觀症狀極常見但缺系統盛行率；義大利一份室內泳池工作人員調查中，紅眼 48.9%、眼癢 44.4%(Ahmad 2018 綜述轉引)
+    prevalence: 游泳者紅眼/刺激主觀症狀常見，但缺系統盛行率；義大利一份室內泳池「工作人員」調查中，紅眼 48.9%、眼癢 44.4%(Ahmad 2018 綜述轉引)，不能當成泳者的比例
     certainty: 🟢
     evidence_grade: C
     caveat: 缺游泳者眼症狀全球前瞻盛行率；『結膜炎』vs『刺激』判準不一；多數研究聚焦職業工作者非一般泳者
@@ -2642,7 +2642,7 @@ injuries:
   - text: 僅補純水、電解質不足
     grade: B
   prevention:
-  - text: 『按口渴補水(drink to thirst)』，不預防性過量補水
+  - text: 一般情況『按口渴補水(drink to thirst)』，不預防性過量補水；熱環境中的兒童口渴不夠準，改成固定時間喝幾口、不硬灌
     grade: A
   - text: 補含鈉電解質飲料取代純水
     grade: B
@@ -2706,8 +2706,8 @@ injuries:
   flags:
     contested:
     - claim: 補水策略
-      consensus_source: 『按口渴補水』為現行主流共識
-      dissent_source: 部分早期耐力指引(pre-2010)推薦定時補水
+      consensus_source: 一般情況按口渴補水，不喝到體重變重
+      dissent_source: 長時間、高溫、流汗多的競技選手，近年的運動防護文件(2017、2018)仍建議按個人計畫喝；差別在對象，不是新舊
     vintage_warning: false
 - id: drowning
   zh: 溺水 / 近乎溺水
@@ -2842,6 +2842,256 @@ injuries:
       dissent_source: 標準成人驟停 CAB(壓縮優先)演算法
     vintage_warning: false
     terminology_note: 『乾溺水 dry drowning』『近乎溺水 near-drowning』為過時/不建議術語，ILCOR 統一用『溺水(存活/死亡)』描述
+- id: exertional-heat-exhaustion
+  zh: 運動性熱衰竭
+  en: Exertional heat exhaustion
+  category: D-systemic-acute
+  environment:
+  - pool
+  - open_water
+  sport_variant:
+  - swim
+  - open_water_swim
+  layer:
+  - public
+  - clinical
+  fatal_acute: false
+  structures:
+  - 心血管系統
+  - 體溫調節
+  - 體液-電解質平衡
+  mechanism:
+    summary: 在熱的環境運動，血液要同時供應肌肉和皮膚散熱，加上流汗缺水與能量耗竭，血壓和心輸出撐不住，人就練不下去。核心體溫會升高，但通常低於 40°C(部分機構用 40.5°C)，沒有中樞神經異常。
+    trigger_phase: 溫水池高強度長課、悶熱室內池、戶外曝曬訓練、季初或剛到熱的地方
+    who: 未熱適應者、體能不足者、剛生病(尤其發燒或腸胃炎)者、下水前已缺水者、過重者、同日多場且恢復不足的兒少
+  epidemiology:
+    prevalence: 泳池與開放水域都沒有可靠的發生率
+    certainty: 🔴
+    evidence_grade: Expert
+    caveat: 定義與數字主要來自陸上運動、軍隊與職場；套用到泳者是外推
+    sources:
+    - 'Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O''Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers'' Association Position Statement: Exertional Heat Illnesses. Journal of Athletic Training.'
+    - Bergeron, M. F., Devore, C., & Rice, S. G. (2011). Policy statement—Climatic heat stress and exercising children and adolescents. Pediatrics.
+    source_ids:
+    - src.pmid-26381473
+    - src.pmid-21824876
+  risk_factors:
+  - text: 環境熱、水溫高、通風差、曝曬
+    grade: Expert
+  - text: 未熱適應
+    grade: Expert
+  - text: 目前或最近生病，尤其發燒、上吐下瀉
+    grade: Expert
+  - text: 缺水、恢復時間不足、強度過高
+    grade: Expert
+  - text: 影響體溫調節的藥物(如治療注意力不足過動的藥、利尿劑)
+    grade: Expert
+  prevention:
+  - text: 熱的日子降強度、拉長休息、縮短課
+    grade: Expert
+  - text: 約 1–2 週逐步熱適應
+    grade: Expert
+  - text: 兒少定時喝水、隨手可得，不喝過頭
+    grade: Expert
+  - text: 生病中或剛病好避開熱環境運動
+    grade: Expert
+  management:
+    red_flags:
+    - 混亂、講話不清、行為怪異、走路不穩、抽搐、昏倒 → 當熱中暑處理(見下一條)
+    - 降溫休息 30 分鐘沒有好轉，或中途變糟 → 叫救護車
+    - 喝了很多水、體重變重，又頭痛、嘔吐、腫脹 → 懷疑低血鈉，不要再灌水，送醫
+    acute: 停止運動、離水、移到陰涼通風處；脫掉泳帽、防寒衣等多餘衣物；冷水噴灑或擦身加搧風；躺下、可抬高腿；人清醒且不吐才小口喝水或電解質飲料；全程有人陪。
+    pain_rules: null
+    rehab: null
+    functional_progression_criteria:
+    - 症狀完全消失、補足水分、隔天沒有不適
+    swim_modifications_in_rehab:
+    - 先回到較涼的水、較短、較低強度
+    return_to_train: 當天不回水(美國運動防護員協會：不建議同日恢復，證據等級 C)；症狀全消後漸進恢復
+    return_to_compete: null
+    prognosis: 多數在降溫與休息後約 30 分鐘內明顯好轉；沒好轉要重新想診斷
+  population_notes:
+    age:
+      youth: 提醒喝水、排固定喝水時間；沒好轉就提早送醫
+      adult_beginner: null
+      masters: 慢性病或服藥者送醫門檻放低
+    sex: null
+    ability: null
+    lifecycle: null
+  links:
+    mechanism_link: 熱衰竭、熱中暑與低血鈉的處理不同：低血鈉不能再給水；分不出來時打 119、不餵水、摸起來燙就先降溫
+    mechanism_link_ids:
+    - exertional-heat-stroke
+    - dehydration-hyponatremia
+    technical_link: null
+    technical_link_ids: []
+    perception_link: null
+    perception_link_ids: []
+  references:
+  - citation: 'Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O''Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers'' Association Position Statement: Exertional Heat Illnesses. Journal of Athletic Training.'
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-26381473
+  - citation: Bergeron, M. F., Devore, C., & Rice, S. G. (2011). Policy statement—Climatic heat stress and exercising children and adolescents. Pediatrics.
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-21824876
+  - citation: NHS (2026). Heat exhaustion and heatstroke.
+    certainty: 🟠
+    verified: true
+    source_ids:
+    - src.nhs-heat-exhaustion-heatstroke
+  - citation: CDC/NIOSH (2026). Heat-related Illnesses.
+    certainty: 🟠
+    verified: true
+    source_ids:
+    - src.cdc-niosh-heat-related-illnesses
+  flags:
+    contested:
+    - claim: 熱中暑的體溫線
+      consensus_source: 看神智，不靠體溫排除；參考線用 40°C
+      dissent_source: 美國運動防護員協會用 40.5°C
+    vintage_warning: false
+- id: exertional-heat-stroke
+  zh: 運動性熱中暑
+  en: Exertional heat stroke
+  category: D-systemic-acute
+  environment:
+  - pool
+  - open_water
+  sport_variant:
+  - swim
+  - open_water_swim
+  layer:
+  - public
+  - clinical
+  fatal_acute: true
+  structures:
+  - 中樞神經系統
+  - 體溫調節
+  - 肝
+  - 腎
+  - 肌肉
+  - 心臟
+  mechanism:
+    summary: 運動產熱超過身體散熱能力，核心體溫過高(通常高於 40°C)，並出現中樞神經異常；拖久會傷到腦、肝、腎、肌肉和心臟。預後與高溫持續多久有關。可以在沒有明顯脫水時發生，也不一定要大熱天。水溫接近體溫時，水帶走的熱變少，水裡一樣會過熱。
+    trigger_phase: 高強度訓練或比賽中，或剛結束時；水太暖的開放水域賽事
+    who: 同熱衰竭；另含曾經熱中暑者、硬撐不肯停的競技選手
+  epidemiology:
+    prevalence: 游泳沒有可靠發生率。外推參考：美國一場 7 英里路跑 18 年 274 例，平均每 1000 名完賽者約 2.1 例
+    certainty: 🟡
+    evidence_grade: C
+    caveat: 路跑數據不能當游泳發生率；開放水域的個案文獻與水溫研究都少
+    sources:
+    - Demartini, J. K., Casa, D. J., Stearns, R., Belval, L., Crago, A., Davis, R., & Jardine, J. (2015). Effectiveness of cold water immersion in the treatment of exertional heat stroke at the Falmouth Road Race. Medicine and Science in Sports and Exercise.
+    - Macaluso, F., Barone, R., Isaacs, A. W., Farina, F., Morici, G., & Di Felice, V. (2013). Heat stroke risk for open-water swimmers during long-distance events. Wilderness & Environmental Medicine.
+    - 'Markey K, Galan-Lopez N, Esh C, et al. (2026). Thermoregulatory responses in open water and pool swimming: Presentation of hypothermia and hyperthermia within and outside of World Aquatics water temperature thresholds. J Sci Med Sport 29(1):28-41. PMID 40783351'
+    source_ids:
+    - src.pmid-24983342
+    - src.pmid-23891244
+    - src.pmid-40783351
+  risk_factors:
+  - text: 高強度(產熱是主因)加上熱、濕、不通風
+    grade: B
+  - text: 未熱適應、體能不足、過重
+    grade: Expert
+  - text: 目前或最近生病、發燒
+    grade: Expert
+  - text: 興奮劑類藥物、影響散熱的衣物裝備
+    grade: Expert
+  - text: 曾經熱中暑
+    grade: Expert
+  prevention:
+  - text: 水溫或氣溫過高時改課、縮短或取消
+    grade: Expert
+  - text: 熱適應；剛病好不進熱池做高強度
+    grade: Expert
+  - text: 熱環境訓練或賽事先備好可泡冷水的容器、冰、毛巾、風扇
+    grade: Expert
+  - text: 喝水有幫助但擋不住熱中暑，不能取代降強度
+    grade: Expert
+  management:
+    red_flags:
+    - 在熱或高強度運動中神智改變：混亂、講話不清、躁動、認不得人、走路不穩、抽搐、昏迷 → 立刻當熱中暑處理
+    - 滿身大汗不能排除；額溫、耳溫正常也不能排除
+    acute: 先救離水、打 119，不等救護車就開始降溫。首選：泡冷水或冰水到脖子，持續攪動，全程有人扶住頭頸、看呼吸。做不到：冷水淋全身加搧風，或用冰水毛巾輪流敷軀幹和四肢；單靠幾個冰袋效果差，只當最後手段。意識不清不餵水。不要用退燒藥。沒有正常呼吸就先做心肺復甦。有合格醫護與設備時，先降溫再送醫。
+    pain_rules: null
+    rehab: null
+    functional_progression_criteria:
+    - 醫師評估，血液檢查恢復正常
+    - 在較涼環境低強度運動沒有異常，再逐步加熱、加量
+    swim_modifications_in_rehab:
+    - 先涼水、短課、低強度，有人看著；最後才回到熱環境與高強度
+    return_to_train: 休息 7–21 天、血液檢查正常、醫師同意後才漸進恢復(美國運動防護員協會，證據等級 C)
+    return_to_compete: 能在熱環境完成漸進訓練且沒有異常，由醫師同意
+    prognosis: 快速降溫者存活率很高：上述路跑 274 例以冷水浸泡處理，全數存活；延遲降溫會增加器官損傷與死亡風險
+  population_notes:
+    age:
+      youth: 水分足夠時，散熱能力不比成人差(美國兒科學會 2011)。危險在硬撐、休息不夠、生病還練。處置原則相同
+      adult_beginner: null
+      masters: 口渴較不敏感，常合併慢性病或服藥，門檻放低
+    sex: null
+    ability: null
+    lifecycle:
+      open_water: 世界水上運動總會現行上限為水溫 31°C；一篇 2013 回顧主張避免超過 33°C，不能當成 33°C 以下安全
+  links:
+    mechanism_link: 熱衰竭、熱中暑與低血鈉的處理不同：低血鈉不能再給水；分不出來時打 119、不餵水、摸起來燙就先降溫
+    mechanism_link_ids:
+    - exertional-heat-exhaustion
+    - dehydration-hyponatremia
+    technical_link: null
+    technical_link_ids: []
+    perception_link: null
+    perception_link_ids: []
+  references:
+  - citation: 'Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O''Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers'' Association Position Statement: Exertional Heat Illnesses. Journal of Athletic Training.'
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-26381473
+  - citation: Demartini, J. K., Casa, D. J., Stearns, R., Belval, L., Crago, A., Davis, R., & Jardine, J. (2015). Effectiveness of cold water immersion in the treatment of exertional heat stroke at the Falmouth Road Race. Medicine and Science in Sports and Exercise.
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-24983342
+  - citation: 'Douma, M. J., Aves, T., Allan, K. S., Bendall, J. C., Berry, D. C., Chang, W. T., Epstein, J., Hood, N., Singletary, E. M., Zideman, D., & Lin, S. (2020). First aid cooling techniques for heat stroke and exertional hyperthermia: A systematic review and meta-analysis. Resuscitation.'
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-31981710
+  - citation: Macaluso, F., Barone, R., Isaacs, A. W., Farina, F., Morici, G., & Di Felice, V. (2013). Heat stroke risk for open-water swimmers during long-distance events. Wilderness & Environmental Medicine.
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-23891244
+  - citation: 'Markey K, Galan-Lopez N, Esh C, et al. (2026). Thermoregulatory responses in open water and pool swimming: Presentation of hypothermia and hyperthermia within and outside of World Aquatics water temperature thresholds. J Sci Med Sport 29(1):28-41. PMID 40783351'
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-40783351
+  - citation: Bergeron, M. F., Devore, C., & Rice, S. G. (2011). Policy statement—Climatic heat stress and exercising children and adolescents. Pediatrics.
+    certainty: 🟢
+    verified: true
+    source_ids:
+    - src.pmid-21824876
+  - citation: NHS (2026). Heat exhaustion and heatstroke.
+    certainty: 🟠
+    verified: true
+    source_ids:
+    - src.nhs-heat-exhaustion-heatstroke
+  - citation: CDC/NIOSH (2026). Heat-related Illnesses.
+    certainty: 🟠
+    verified: true
+    source_ids:
+    - src.cdc-niosh-heat-related-illnesses
+  flags:
+    contested:
+    - claim: 熱中暑的體溫線
+      consensus_source: 看神智，不靠體溫排除；參考線用 40°C
+      dissent_source: 美國運動防護員協會用 40.5°C
+    vintage_warning: false
 - id: exertional-sudden-cardiac-death
   zh: 運動性猝死（游泳 / 運動員）
   en: Exertional sudden cardiac death — swimming / athletes

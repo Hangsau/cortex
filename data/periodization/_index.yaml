@@ -127,7 +127,7 @@ taper:
 - id: periodization.taper.volume
   file: taper.yaml
   name_zh: 訓練量
-  gist_zh: 標準降41–60%；高量訓練塊後降60–90%
+  gist_zh: 標準降41–60%；高量訓練塊後先拉長減量期
   stages:
   - t2c
   - t2w
