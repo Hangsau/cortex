@@ -72,7 +72,7 @@ indicators:
   stroke: common
   level: L4
   aspect: 壓力崩潰
-  indicator: 慢游技術正確但加速後崩潰；EVF 在高划頻下消失；蛙式踢腿時機在速度下跑掉；蝶式第二踢失同步
+  indicator: 慢游技術正確但加速後崩潰；EVF 在高划頻下消失；蛙式踢腿時機在速度下跑掉；蝶式推水踢失同步
   framework_state: 壓力下感知維持不住：技術開始崩潰
   quant_ref: SWOLF 40-50（自由式 25 m 參考值，與 water-sense-levels 自由式一致；各泳式級距不同，見該檔）；高速不超過 +8
   evidence:
@@ -406,19 +406,19 @@ indicators:
   stroke: fly
   level: L3
   aspect: 兩踢時機
-  indicator: 能描述「第一踢在手入水時」；第二踢和出水有部分同步感
+  indicator: 能描述「入水踢在手入水時」；推水踢和出水有部分同步感
   framework_state: 節律感知萌芽
   evidence:
   - certainty: 🟢
-    text: 34 名男性競技泳者 50 m 蝶式衝刺：第一踢相對手入水的時間指標與游速相關（r = −0.45），作者解讀為第一踢相對入水適度提早，划手推進期較長、滑行期較短。
+    text: 34 名男性競技泳者 50 m 蝶式衝刺：入水踢相對手入水的時間指標與游速相關（r = −0.45），作者解讀為入水踢相對入水適度提早，划手推進期較長、滑行期較短。
     source: Strzała et al. 2017
     source_ids:
     - src.pmc-2018
 - id: fly.L4.second-kick
   stroke: fly
   level: L4
-  aspect: 第二踢失守
-  indicator: 加速後第二踢消失；疲勞後手出水無法「飛過」水面；髖部下沉明顯
+  aspect: 推水踢失守
+  indicator: 加速後推水踢消失；疲勞後手出水無法「飛過」水面；髖部下沉明顯
   framework_state: 壓力下感知失守
   evidence:
   - certainty: 🟡
@@ -440,9 +440,9 @@ indicators:
   stroke: fly
   level: L5
   aspect: 兩踢功能分化
-  indicator: 能區分第一踢（輕、穩、觸發）和第二踢（強、同步出水）的不同感知
+  indicator: 能區分入水踢（輕、穩、觸發）和推水踢（強、同步出水）的不同感知
   framework_state: 感知自動化過渡
-  note: 兩踢功能分化是蝶式最重要的進階感知——第一踢（輕、觸發）與第二踢（強、同步出水）是不同的感知對象。
+  note: 兩踢功能分化是蝶式最重要的進階感知——入水踢（輕、觸發）與推水踢（強、同步出水）是不同的感知對象。
   evidence:
   - certainty: 🟡
     text: 11 名菁英蝶式泳者的重心加速度：以手入水為起點，加速峰依序出現在踢腿（1.9 m/s²）、外划（1.4）、內划（4.2）、踢腿與上划同時（2.3）。兩次踢落在划手週期的不同位置、搭配不同的手臂動作；這篇沒有分開量兩踢各自的推力。
@@ -450,7 +450,7 @@ indicators:
     source_ids:
     - src.mason-1992-a
   - certainty: 🟠
-    text: 兩踢任務不同——第二踢負責把划手推到底並帶動手臂出水恢復；泳者常忽略或不重視第二踢。
+    text: 兩踢任務不同——推水踢負責把划手推到底並帶動手臂出水恢復；泳者常忽略或不重視推水踢。
     source: 3 Common Butterfly Mistakes to Fix. Swim Like A Fish.
     source_ids:
     - src.swim-like-a-fish-2025

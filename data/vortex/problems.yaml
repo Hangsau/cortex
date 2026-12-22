@@ -982,14 +982,14 @@ problems:
 - id: prob.fly.late-second-kick
   stroke: fly
   category: timing
-  title: 手臂已離水才做第二踢，回臂失去銜接
+  title: 手臂已離水才做推水踢，回臂失去銜接
   links:
     technical_analysis:
     - fly.tech.8
     drills: []
     interventions: []
     water_interventions: []
-  cross_ref: 第二踢在手臂離水時發生
+  cross_ref: 推水踢在手臂離水時發生
   cross_ref_ids:
   - fly.err9
   coverage_gap:
@@ -998,7 +998,7 @@ problems:
   observable: '- 手已離水，腳才開始第二次向下踢。
 
     - 踢腿與推水沒有出現在同一段時間。'
-  mechanism_summary: 第二踢的銜接對象是手臂末段推進；若等手離水才踢，兩個推進事件就被分開。只比較這個先後，不從時序外觀推算力量或傷害。
+  mechanism_summary: 推水踢的銜接對象是手臂末段推進；若等手離水才踢，兩個推進事件就被分開。只比較這個先後，不從時序外觀推算力量或傷害。
 - id: prob.fly.excess-kick
   stroke: fly
   category: kick

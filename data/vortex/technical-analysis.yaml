@@ -1895,7 +1895,7 @@ points:
   stroke: fly
   category: concept
   title: 蝶式動力鏈——胸廓起波、髖膝踝依序加速、兩踢接上手臂推進
-  summary: 蝶式以胸廓／下肋啟動頭尾方向波動，運動波經髖、膝傳到踝腳並逐節增加振幅；第一踢接手臂入水與新一輪波動，第二踢接 insweep／push 形成週期內第二個速度峰值。
+  summary: 蝶式以胸廓／下肋啟動頭尾方向波動，運動波經髖、膝傳到踝腳並逐節增加振幅；入水踢接手臂入水與新一輪波動，推水踢接 insweep／push 形成週期內第二個速度峰值。
   mechanism:
     certainty: 🟡
     source_ids:
@@ -1915,7 +1915,7 @@ points:
     - src.riewald-rodeo-2015
   practical_implication: '- **50m**：壓縮垂直振幅、提高波頻；保留胸—髖—腳順序與兩踢，只把波形做得短而快。
 
-    - **100m**：使用中等波幅；第一踢守入水與前伸，第二踢守推水與回臂出水。
+    - **100m**：使用中等波幅；入水踢守入水與前伸，推水踢守推水與回臂出水。
 
     - **200m**：使用完整但不過深的波形，以每次波動的前進距離與呼吸後回落速度控制能耗。
 
@@ -1955,13 +1955,13 @@ points:
   stroke: fly
   category: undulation
   title: 六節點動力鏈——用最早失序點決定修正位置
-  summary: 蝶式六節點依序為胸／下肋啟動、髖部跟隨與放大、膝部傳遞、踝腳末端加速、第一踢接入水、第二踢接推水。診斷時修正最早失序的節點，下游節點通常會隨順序恢復。
+  summary: 蝶式六節點依序為胸／下肋啟動、髖部跟隨與放大、膝部傳遞、踝腳末端加速、入水踢接入水、推水踢接推水。診斷時修正最早失序的節點，下游節點通常會隨順序恢復。
   mechanism:
     certainty: 🟢
     source_ids:
     - src.veiga-2022
     - src.hall-murphy-2020
-    text: 胸廓與髖的相位決定近端波形，膝與踝負責把波形轉成末端速度；第一踢把入水後的身體送回前伸流線，第二踢把腿部推進峰接到手臂insweep／push。越早出現的相位錯誤，影響的下游節點越多。「六節點」這個切法是 Hall & Murphy 泳書整合後的教學分段，不是文獻量測出來的節段界線——UUS 運動學文獻確認的是軀幹與下肢節段、頻率、振幅、時序共同決定表現，並未把身體切成這六段。
+    text: 胸廓與髖的相位決定近端波形，膝與踝負責把波形轉成末端速度；入水踢把入水後的身體送回前伸流線，推水踢把腿部推進峰接到手臂insweep／push。越早出現的相位錯誤，影響的下游節點越多。「六節點」這個切法是 Hall & Murphy 泳書整合後的教學分段，不是文獻量測出來的節段界線——UUS 運動學文獻確認的是軀幹與下肢節段、頻率、振幅、時序共同決定表現，並未把身體切成這六段。
   evidence:
   - certainty: 🟢
     text: UUS 文獻確認軀幹與下肢節段運動學、頻率、振幅與時序共同決定水下波動表現。
@@ -1973,7 +1973,7 @@ points:
     source: Hall & Murphy, Fundamentals of Fast Swimming, 2020
     source_ids:
     - src.hall-murphy-2020
-  practical_implication: '依最早失序點處理：胸部不動→胸壓與body dolphin；髖未跟隨→小幅胸髖波；膝過早屈曲→直腿起波後延遲屈膝；踝腳速度不足→蹠屈活動度與末端快速鞭打；第一踢過晚→對齊手入水；第二踢過晚→對齊insweep／push。每次只修最早一點，再以15–25m時間與stroke count確認整條鏈恢復。
+  practical_implication: '依最早失序點處理：胸部不動→胸壓與body dolphin；髖未跟隨→小幅胸髖波；膝過早屈曲→直腿起波後延遲屈膝；踝腳速度不足→蹠屈活動度與末端快速鞭打；入水踢過晚→對齊手入水；推水踢過晚→對齊insweep／push。每次只修最早一點，再以15–25m時間與stroke count確認整條鏈恢復。
 
     '
 - id: fly.tech.5
@@ -1990,14 +1990,14 @@ points:
   stroke: fly
   category: kick
   title: 兩踢功能高度不對稱：不可混同對待
-  summary: 蝶式每划包含兩次功能完全不同的海豚踢，第一踢負責波動啟動與推進橋接，第二踢負責推進放大與恢復助力。
+  summary: 蝶式每划包含兩次功能完全不同的海豚踢：手入水時的入水踢負責波動啟動與推進橋接，手往後推水時的推水踢負責推進放大與恢復助力。各書編號不同，有的把入水那踢叫第一踢，有的把推水那踢叫第一踢，這裡一律用名字。
   mechanism:
     certainty: 🟠
-    observation_basis: 「兩踢在時機、方向、任務上不同」是動作定義層的推導；真正需要觀察者背書的是**崩潰順序** （疲勞時第二踢先失守）。這條的來源是 Swim Like A Fish 的公開教學內容（2025），不是本專案的教練觀測，也未見量測研究；族群是一般競技蝶式訓練者，未分年齡與程度。外推邊界：沒有查到把疲勞條件下兩踢的推進力或時序分別量化、確認先後崩潰序的文獻，所以此順序只能當檢查的起手方向，不能當成必然。
-    text: 兩踢在時機、方向、任務、協調難度上均不同；疲勞時第二踢先崩潰（協調難度最高），第一踢後崩潰；需分別針對性訓練。
+    observation_basis: 「兩踢在時機、方向、任務上不同」是動作定義層的推導；真正需要觀察者背書的是**崩潰順序** （疲勞時推水踢先失守）。這條的來源是 Swim Like A Fish 的公開教學內容（2025），不是本專案的教練觀測，也未見量測研究；族群是一般競技蝶式訓練者，未分年齡與程度。外推邊界：沒有查到把疲勞條件下兩踢的推進力或時序分別量化、確認先後崩潰序的文獻，所以此順序只能當檢查的起手方向，不能當成必然。
+    text: 兩踢在時機、方向、任務、協調難度上均不同；疲勞時推水踢先崩潰（協調難度最高），入水踢後崩潰；需分別針對性訓練。
   evidence:
   - certainty: 🟠
-    text: 常見的訓練錯誤是忽略或不重視第二踢——有些泳者為了省力乾脆不踢第二下
+    text: 常見的訓練錯誤是忽略或不重視推水踢——有些泳者為了省力乾脆不踢推水踢
     source: 3 Common Butterfly Mistakes to Fix. Swim Like A Fish.
     source_ids:
     - src.swim-like-a-fish-2025
@@ -2005,14 +2005,14 @@ points:
 - id: fly.tech.7
   stroke: fly
   category: kick
-  title: 第一踢（Entry Kick）：波動啟動與推進橋接
-  summary: 第一踢在手臂入水時執行，同時啟動波動鏈、填補推進空隙、定位身體深度影響捕水角度；它與第二踢的推進貢獻孰大，目前資料判不出來。
+  title: 入水踢（Entry Kick）：波動啟動與推進橋接
+  summary: 入水踢在手臂入水時執行，同時啟動波動鏈、填補推進空隙、定位身體深度影響捕水角度；它與推水踢的推進貢獻孰大，目前資料判不出來。
   mechanism:
     certainty: 🟢
     source_ids:
     - src.strzala-2017
     - src.maglischo-2003-swimming-fastest
-    text: 第一踢的時機比值（entry-kick temporal index）與游速呈顯著負相關（r=−0.45）——第一踢越早執行，臂推進期越長，阻力越低；下踢使髖部上浮，協助手臂入水延伸對齊（EVF直接相關）。
+    text: 入水踢的時機比值（entry-kick temporal index）與游速呈顯著負相關（r=−0.45）——入水踢越早執行，臂推進期越長，阻力越低；下踢使髖部上浮，協助手臂入水延伸對齊（EVF直接相關）。
   evidence:
   - certainty: 🟢
     text: entry-kick temporal index 與游速顯著負相關 r=−0.45；entry-kick 是速度獨立預測因子
@@ -2020,26 +2020,26 @@ points:
     source_ids:
     - src.strzala-2017
   - certainty: 🟡
-    text: Maglischo 2003 認為第一踢是多數泳者最具推進力的踢。這與第二踢常被稱為「Power Kick」的教學說法方向相反；Mason 1992 的量測把第二踢與上划合併成一個峰值（見 fly.tech.11），無法拿來裁決兩踢強弱。（2026-10-02 由摘要中的定論降為來源主張。）
+    text: Maglischo 2003 認為入水踢是多數泳者最具推進力的踢。這與推水踢常被稱為「Power Kick」的教學說法方向相反；Mason 1992 的量測把推水踢與上划合併成一個峰值（見 fly.tech.11），無法拿來裁決兩踢強弱。（2026-10-02 由摘要中的定論降為來源主張。）
     source: Maglischo 2003
     source_ids:
     - src.maglischo-2003-swimming-fastest
-  practical_implication: 第一踢時機是可量化的訓練指標，精英訓練已開始量化其相對時機。
+  practical_implication: 入水踢時機是可量化的訓練指標，精英訓練已開始量化其相對時機。
 - id: fly.tech.8
   stroke: fly
   category: kick
-  title: 第二踢（Exit Kick，教練常稱 Power Kick）：推進放大與恢復助力
-  summary: 第二踢與 Upsweep 同步，腳踢力與手臂推力疊加，同時抬起髖部抵消出水重心下沉，為空中Recovery提供充分動量。
+  title: 推水踢（Exit Kick，教練常稱 Power Kick）：推進放大與恢復助力
+  summary: 推水踢與 Upsweep 同步，腳踢力與手臂推力疊加，同時抬起髖部抵消出水重心下沉，為空中Recovery提供充分動量。
   mechanism:
     certainty: 🔵
-    text: 第二踢是在對抗上半身出水重力的唯一踢，缺少它手臂必須靠背肩主動拉出水——是蝶式疲勞和肩傷的最常見機制之一；正確時序讓出水「被彈出去」而非「用力拉出去」。
+    text: 推水踢是在對抗上半身出水重力的唯一踢，缺少它手臂必須靠背肩主動拉出水——是蝶式疲勞和肩傷的最常見機制之一；正確時序讓出水「被彈出去」而非「用力拉出去」。
   evidence:
   - certainty: 🟠
-    text: 第二踢是把划手推到底、並讓手臂在上方順利完成恢復的那一踢
+    text: 推水踢是把划手推到底、並讓手臂在上方順利完成恢復的那一踢
     source: 3 Common Butterfly Mistakes to Fix. Swim Like A Fish.
     source_ids:
     - src.swim-like-a-fish-2025
-  practical_implication: 第二踢與出水的同步是最容易被忽略但影響最大的時序問題，疲勞後需優先維持。
+  practical_implication: 推水踢與出水的同步是最容易被忽略但影響最大的時序問題，疲勞後需優先維持。
 - id: fly.tech.9
   stroke: fly
   category: kick
@@ -2066,7 +2066,7 @@ points:
   stroke: fly
   category: stroke-cycle
   title: 一個完整划手週期的閉環連動地圖
-  summary: 蝶式一個划手週期由低頭入水→第一踢→外划捕水→內划→上划與第二踢同時→出水→空中恢復→入水構成閉環，每節點同時完成自身任務並為下一步準備條件。
+  summary: 蝶式一個划手週期由低頭入水→入水踢→外划捕水→內划→上划與推水踢同時→出水→空中恢復→入水構成閉環，每節點同時完成自身任務並為下一步準備條件。
   mechanism:
     certainty: 🔵
     text: 任何節點的品質同時決定「接收多少上一步能量」與「給下一步輸送多少能量」——節點失品質的代價是雙向的。
@@ -2075,7 +2075,7 @@ points:
   stroke: fly
   category: stroke-cycle
   title: 五個推進加速峰值量化（Mason et al. 1992）
-  summary: 精英蝶式選手每週期有五個推進加速峰值，Insweep 最大（4.2 m/s²），其次為第二踢+Upsweep（2.3，兩者合併為一個峰值，無法分出第二踢本身的貢獻）、第一踢（1.9）、外划（1.4）；乘波為非主動推進。
+  summary: 精英蝶式選手每週期有五個推進加速峰值，Insweep 最大（4.2 m/s²），其次為推水踢+Upsweep（2.3，兩者合併為一個峰值，無法分出推水踢本身的貢獻）、入水踢（1.9）、外划（1.4）；乘波為非主動推進。
   mechanism:
     certainty: 🟡
     source_ids:
@@ -2083,7 +2083,7 @@ points:
     text: 峰值分布說明蝶式推進來自多個協調節點而非單一動作，各峰值間的時序連接品質決定整體速度。**「五個推進節點 + Insweep 為最大」這個定性結構至今未被推翻**，但具體數字（4.2 / 1.9 / 2.3 / 1.4 m/s²）來自 Mason 1992 單一研究（n 小）、現代影像分析尚未發表同等量化的替代研究，故**具體數值應視為單一研究結果而非定論**——實務上記住「Insweep 是最大、各峰值有時序」即可，不需精確數字。
   evidence:
   - certainty: 🟡
-    text: 量化五個推進加速峰值：Insweep 4.2 m/s²、Entry Kick 1.9、Outsweep 1.4、第二踢+Upsweep 2.3（屬單一研究，定性順序仍被現代影像支持，具體數字屬歷史參考）
+    text: 量化五個推進加速峰值：Insweep 4.2 m/s²、Entry Kick 1.9、Outsweep 1.4、推水踢+Upsweep 2.3（屬單一研究，定性順序仍被現代影像支持，具體數字屬歷史參考）
     source: Mason et al. 1992
     source_ids:
     - src.mason-1992-a
@@ -2095,7 +2095,7 @@ points:
   summary: 外划有約 1.4 m/s² 的推進力（升力機制），但不允許被主動強調；其核心功能是讓手臂到達 EVF 起始位置的捕水準備動作。
   mechanism:
     certainty: 🔵
-    text: 主動外划干擾「入水後手部相對水減速、銜接，再到 Insweep 加速」的節奏，壓縮 Insweep 的加速空間；理論最優幅度是「足以接收第一踢波動慣性、到達捕水位置所需的最小幅度」——過大或過小均為次優解。
+    text: 主動外划干擾「入水後手部相對水減速、銜接，再到 Insweep 加速」的節奏，壓縮 Insweep 的加速空間；理論最優幅度是「足以接收入水踢波動慣性、到達捕水位置所需的最小幅度」——過大或過小均為次優解。
   evidence:
   - certainty: 🟡
     text: 外划階段存在升力推進，但貢獻可能被部分研究高估
@@ -2110,7 +2110,7 @@ points:
   stroke: fly
   category: stroke-cycle
   title: 五階段划水分析（外划→捕水→內划→上划→回臂）
-  summary: 蝶式划水五階段功能依次為定位（外划）、槳面建立（捕水EVF）、主推進（內划）、推進疊加（上划+第二踢）、波動重置（回臂）。
+  summary: 蝶式划水五階段功能依次為定位（外划）、槳面建立（捕水EVF）、主推進（內划）、推進疊加（上划+推水踢）、波動重置（回臂）。
   mechanism:
     certainty: 🔵
     text: 內划（Insweep）是主推進相，外划與捕水是它的空間定位前置；回臂是能量從水下移交空中的重置動作，初始動量品質決定下一週期波動起點。
@@ -2194,13 +2194,13 @@ points:
   summary: 正確出水順序為肩→肘→前臂→小指先出；Recovery 目標是以最低能量在最短時間內回到能觸發高品質波動的入水位置，低位弧線路徑（貼近水面）最節能。
   mechanism:
     certainty: 🔵
-    text: 低位 Recovery 依賴出水有初始動量、肩胛骨主動內收、肩關節足夠活動度三個前提；高舉弧線需三角肌主動抬臂，快速疲勞；第二踢與出水同步讓出水「被彈出去」而非主動拉出。
+    text: 低位 Recovery 依賴出水有初始動量、肩胛骨主動內收、肩關節足夠活動度三個前提；高舉弧線需三角肌主動抬臂，快速疲勞；推水踢與出水同步讓出水「被彈出去」而非主動拉出。
   practical_implication: Recovery 是系統重置動作，重置品質決定下一週期起點；低位路徑是能量守恆的結果，不只是技術習慣。
 - id: fly.tech.21
   stroke: fly
   category: timing
   title: 入水後的短暫銜接：手臂前伸、不主動施力
-  summary: 入水後有一段短暫的銜接：手臂前伸、不主動外划或下壓，讓第一踢與胸部下壓帶身體到捕水位置；過深入水會讓向下的衝量變成阻力。
+  summary: 入水後有一段短暫的銜接：手臂前伸、不主動外划或下壓，讓入水踢與胸部下壓帶身體到捕水位置；過深入水會讓向下的衝量變成阻力。
   mechanism:
     certainty: 🟠
     observation_basis: 本檔未記錄觀察者；這是蝶式教學常見的時序描述，族群為競技蝶式泳者。外推邊界：只描述「入水後手臂前伸、不急著施力」這個時序，沒有量測它持續多久，也沒有量測能量如何轉移。
@@ -2210,10 +2210,10 @@ points:
   stroke: fly
   category: fatigue
   title: 蝶式疲勞崩潰五環序列
-  summary: 崩潰依序：①第二踢力量下降→②Recovery抬高→③呼吸向上→④EVF崩潰→⑤第一踢消失；最終近乎純靠手臂划水，波動推進喪失。
+  summary: 崩潰依序：①推水踢力量下降→②Recovery抬高→③呼吸向上→④EVF崩潰→⑤入水踢消失；最終近乎純靠手臂划水，波動推進喪失。
   mechanism:
     certainty: 🔵
-    text: 技術崩潰是神經系統執行最小努力原則的結果——選擇能量成本更低（效率也更低）的動作替代方案；第二踢因協調難度最高（對抗上半身出水）最先被捨棄。
+    text: 技術崩潰是神經系統執行最小努力原則的結果——選擇能量成本更低（效率也更低）的動作替代方案；推水踢因協調難度最高（對抗上半身出水）最先被捨棄。
   practical_implication: 訓練耐力的意義在於延遲崩潰序列的啟動時機，而非忽略各環節的崩潰規律。
 - id: fly.tech.23
   stroke: fly
@@ -2232,7 +2232,7 @@ points:
 
     - 蛙式：insweep 腳速下降（推導假說，尚無疲勞量測），接著才是提早划手打斷滑行
 
-    - 蝶式：第二踢力量下降，接著 Recovery 抬高；末期「游水上面」近乎喪失波動推進
+    - 蝶式：推水踢力量下降，接著 Recovery 抬高；末期「游水上面」近乎喪失波動推進
 
 
     EVF 崩潰在自由式排第三、蝶式排第四，是兩式共同的中後段環節，不是任何一式的首環。'
@@ -2243,7 +2243,7 @@ points:
     - back.tech.24
     - breast.tech.27
     - fly.tech.22
-    text: '首環落在各式協調成本最高、能量代價最大的那個推進環節：蝶式的第二踢要對抗上半身出水，蛙式的 insweep 是腿部唯一直接產生推進的加速段，自由式的 SL 由整條動力鏈的品質決定，仰式的旋轉連動由核心穩定承擔。
+    text: '首環落在各式協調成本最高、能量代價最大的那個推進環節：蝶式的推水踢要對抗上半身出水，蛙式的 insweep 是腿部唯一直接產生推進的加速段，自由式的 SL 由整條動力鏈的品質決定，仰式的旋轉連動由核心穩定承擔。
 
 
       四式接著出現的都是同一種東西——用能量成本較低（效率也較低）的動作替代原本的動作：提高 SR、髖旋轉接手肩旋轉、提早划手、抬高 Recovery。所以疲勞的第一個可觀察訊號是「代償出現」，不是「幅度縮小」；等到幅度明顯縮水時，序列已經走到中段。'
@@ -2256,7 +2256,7 @@ points:
 
     - 蛙式：insweep 腳速是否下降
 
-    - 蝶式：第二踢是否消失'
+    - 蝶式：推水踢是否消失'
   cross_ref: 四式各自的崩潰序列（本條的證據承擔者）：free.tech.24、back.tech.24、breast.tech.27、fly.tech.22
   cross_ref_ids:
   - fly.tech.22
@@ -2424,7 +2424,7 @@ points:
   stroke: fly
   category: concept
   title: 2024–2025 技術教學主流演進趨勢
-  summary: 主流演進包含：波動起點從腿踢轉向胸部/核心起波；第一踢時機精確化；外划幅度縮小趨勢；Recovery 低位化；IVV 監控普及；數位量化工具（PoolShark 等）取代主觀評估。
+  summary: 主流演進包含：波動起點從腿踢轉向胸部/核心起波；入水踢時機精確化；外划幅度縮小趨勢；Recovery 低位化；IVV 監控普及；數位量化工具（PoolShark 等）取代主觀評估。
   mechanism:
     certainty: 🟢
     source_ids:
@@ -2438,7 +2438,7 @@ points:
     source_ids:
     - src.fernandes-2024
   practical_implication: 現代蝶式訓練日益依賴生物力學量化指標，訓練設計應整合 IVV 監控與時序量化工具。
-  cross_ref: 演進趨勢逐項對應：fly.tech.26（胸部起波）、fly.tech.7（第一踢時機）、fly.tech.12（外划幅度縮小）、fly.tech.25（Recovery 低位化與肩活動度）、fly.tech.31（IVV 監控）
+  cross_ref: 演進趨勢逐項對應：fly.tech.26（胸部起波）、fly.tech.7（入水踢時機）、fly.tech.12（外划幅度縮小）、fly.tech.25（Recovery 低位化與肩活動度）、fly.tech.31（IVV 監控）
   cross_ref_ids:
   - fly.tech.26
   - fly.tech.7
